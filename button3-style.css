@@ -1,0 +1,23 @@
+/* Buttons animation/button3-style.css */
+.uiverse-btn-3 {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #a8e6cf, #d4edf5);
+    color: #2c3e50;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.uiverse-btn-3:hover {
+    animation: none;
+    transform: scale(0.95);
+    background: linear-gradient(45deg, #d4edf5, #a8e6cf);
+}
